@@ -1,16 +1,19 @@
 {
-  "dependencies": {
-    "prompt-sync": "^4.2.0"
-  },
   "name": "trabalho-de-rla",
   "version": "1.0.0",
-  "description": "",
-  "main": "mian.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "description": "Médias da turma com bubble sort: trabalho de Raciocínio Lógico e Algoritmos (ADS/UNIFOR).",
+  "main": "main.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "scripts": {
+    "start": "node main.js",
+    "test": "node --test"
+  },
+  "author": "Alexandre da Silva",
+  "license": "MIT",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
 }
